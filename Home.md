@@ -6,7 +6,7 @@ Welcome to the MLFingerprintProxyPlugin wiki!
 * Pandas
 * matplotlib
 * seaborn
-* conda
+* uv
 * Python3.11+
 * SQLLite
 # TechStack Java
